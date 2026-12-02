@@ -1,0 +1,7 @@
+<library path="bravo_hardware">
+  <class name="bravo_hardware/BravoStonefishHardware"
+    type="bravo_hardware::BravoStonefishHardware"
+    base_class_type="hardware_interface::SystemInterface">
+    <description>Reach Bravo 7 ros2_control system interface for Stonefish.</description>
+  </class>
+</library>
